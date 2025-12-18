@@ -56,35 +56,6 @@ collections
 Flask
 scikit-learn
 
-📁 Project Structure
-http-anomaly-detector/
-│
-├── logs/
-│   └── access.log
-│
-├── detectors/
-│   ├── sql_xss_detector.py
-│   └── frequency_detector.py
-│
-├── ml/
-│   ├── feature_extractor.py
-│   ├── train_model.py
-│   └── anomaly_detector.py
-│
-├── waf/
-│   └── realtime_waf.py
-│
-├── utils/
-│   ├── log_parser.py
-│   └── risk_scoring.py
-│
-├── alerts/
-│   └── alerts.log
-│
-├── main.py
-├── requirements.txt
-└── README.md
-
 📄 Supported Log Format
 Apache / Nginx style access logs:
 
